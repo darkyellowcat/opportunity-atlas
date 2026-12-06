@@ -144,17 +144,19 @@ window.ATLAS_PROGRAMS = [
     entry: '从 CNCF 当季项目表进入对应导师计划，按 LFX 平台列出的要求申请。不同社区和批次的窗口会变动。',
     team: '个人申请，与社区维护者合作。', effort: 'CNCF 2026 第三期按三个月全时安排。', delivery: '迁移 Pod 和 ObjectMeta 的校验逻辑，推进已有规则稳定化。',
     cost: '该期设津贴支付节点，个人资格和发放条件按项目规则。', mode: '远程开源开发。',
-    status: '本期申请已截止', enrollmentClosed: true, statusNote: '此处展示 Kubernetes 的 2026 第三期样例。其他 LFX 计划请查各自项目页。',
+    status: '本期已结束', enrollmentClosed: true, statusNote: '此处展示 Kubernetes 的 2026 第三期样例，该期已结束。CNCF 2027 第一期（3–5 月）的 mentee 申请窗口为 2027 年 2 月 3 日 00:00 UTC 至 2 月 16 日 23:59 UTC，课题征集截至 1 月 27 日；Kubernetes 当季是否设题以项目表为准。',
     checked: '2026-11-23',
     try: {label: '做一节 Kubernetes 基础教程', url: 'https://kubernetes.io/docs/tutorials/kubernetes-basics/', note: '本站选用的入门体验。先看应用和 Pod 的关系，再回到课题描述找出待校验的对象。'},
     sources: [
       {label: 'CNCF 当季项目与日程', url: 'https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/03-Sep-Nov/README.md'},
       {label: 'Kubernetes 导师课题', url: 'https://github.com/cncf/mentoring/issues/1960'},
-      {label: 'LFX 全部项目', url: 'https://mentorship.linuxfoundation.org/programs'}
+      {label: 'LFX 全部项目', url: 'https://mentorship.linuxfoundation.org/programs'},
+      {label: 'CNCF 2027 第一期日程（3–5 月）', url: 'https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2027/01-Mar-May/README.md'}
     ],
     events: [
       {title: 'CNCF 第三期申请截止', start: '2026-08-18T23:59:00Z', kind: 'deadline', scope: 'CNCF 2026 第三期', timezone: 'UTC'},
-      {title: 'CNCF 第三期项目结束', start: '2026-11-27', kind: 'event', scope: 'CNCF 2026 第三期学员'}
+      {title: 'CNCF 第三期项目结束', start: '2026-11-27', kind: 'event', scope: 'CNCF 2026 第三期学员'},
+      {title: 'CNCF 2027 第一期 mentee 申请', start: '2027-02-03T00:00:00Z', end: '2027-02-16T23:59:00Z', kind: 'deadline', scope: 'CNCF 2027 第一期（3–5 月），非本期', timezone: 'UTC', uid: 'lfx/lfx-2027-term1-apply', source: 'https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2027/01-Mar-May/README.md'}
     ]
   },
   {
