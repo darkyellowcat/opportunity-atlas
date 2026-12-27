@@ -33,9 +33,9 @@ window.ATLAS_EXTRA = [
     id:"ic-soc",title:"集创赛 · RISC-V CPU 设计与 FPGA 验证",parent:"全国大学生集成电路创新创业大赛 · SoC 设计",
     kind:"竞赛",contestFormat:"可单人组队",region:"国内发起",topics:["芯片设计","嵌入式系统"],summary:"以处理器设计为课题，把指令集和硬件电路联系起来，并在 FPGA 上验证设计。",
     audience:"面向集成电路、计算机科学与技术等相关专业在校生。七星微的本题页面列 A、B 两组，报名前核对组别规则。",entry:"在集创赛官网读企业命题，再查看组别和学校安排。申请举办校选的高校须按校选流程推荐。",team:"按第十届章程，每队 1–3 名学生、1–2 名指导老师，允许跨校组队。",effort:"初赛、分赛区决赛、全国总决赛分阶段进行。",delivery:"按企业命题提交处理器设计和 FPGA 验证材料。",cost:"费用与硬件支持以赛项通知为准。",mode:"硬件设计、验证及分阶段评审。",
-    status:"2026 届参考",statusNote:"展示第十届的企业选题；了解下一届请查看主办方的新通知。",checked:"2026-11-23",edition:"第十届 · 2026 年",
+    status:"2026 届参考",statusNote:"本卡展示第十届七星微企业命题。组委会已于 2026 年 12 月 11 日发布第十一届正式通知：报名截至 2027 年 3 月 5 日，初赛作品提交截至 4 月 1 日，分赛区决赛在 5 月，全国总决赛在 7 月上旬；第十一届具体赛题以官网命题页为准。",checked:"2026-11-23",edition:"第十届 · 2026 年",
     try:{label:"读 RISC-V 处理器企业命题",url:"https://univ.ciciec.com/col.jsp?id=301",note:"在 SoC 设计题目中找到「七星微」，先列出需要设计的模块和验证方式。"},
-    sources:[{label:"SoC 设计企业命题",url:"https://univ.ciciec.com/col.jsp?id=301"},{label:"组委会 · 第十届章程与组队要求",url:"https://univ.ciciec.com/col.jsp?id=123"},{label:"第十届全部命题",url:"https://univ.ciciec.com/col.jsp?id=288"},{label:"组委会赛事通知",url:"https://univ.ciciec.com/col.jsp?id=265"}],
+    sources:[{label:"SoC 设计企业命题",url:"https://univ.ciciec.com/col.jsp?id=301"},{label:"组委会 · 第十一届正式通知（2026-12-11）",url:"https://univ.ciciec.com/h-nd-1150.html"},{label:"组委会 · 第十一届章程与组队要求",url:"https://univ.ciciec.com/col.jsp?id=123"},{label:"第十届全部命题",url:"https://univ.ciciec.com/col.jsp?id=288"},{label:"组委会赛事通知",url:"https://univ.ciciec.com/col.jsp?id=265"}],
     events:[],goals:["参加比赛","做出作品"]
   },
   {
@@ -139,20 +139,20 @@ window.ATLAS_EXTRA = [
   {
     id: 'tableau-iron-viz', title: 'Tableau Iron Viz · 数据可视化', parent: 'Tableau · Iron Viz 全球资格赛',
     kind: '竞赛', contestFormat: '个人赛', region: '国际项目', topics: ['数据可视化', '数据分析'],
-    summary: '从公开数据里找一个值得回答的问题，用图表讲出结论。2026 届资格赛以饮食为主题，评委分别看数据分析、视觉设计和叙事。',
-    audience: '2026 届规则包含中国合法居民。参赛者须在居住地已成年，注册 Tableau Public 账号，并能用英语介绍作品。另有主办方、政府或其所属机构雇员等排除条款，见当届细则。',
-    entry: '从 Iron Viz 官网打开当届资格赛入口，在 Tableau Public 公开发布英文工作簿，再向组委会提交作品链接。',
+    summary: '从公开数据里找一个值得回答的问题，用图表讲出结论。2027 届资格赛以「时间」为主题，评委从设计、分析和叙事三方面评分。',
+    audience: '2027 届规则包含中国合法居民。参赛者须在居住地已成年，注册 Tableau Public 账号并报名成为参赛者，能用英语介绍作品。另有主办方、政府或其所属机构雇员等排除条款，见当届细则。',
+    entry: '从 Iron Viz 官网打开 2027 届资格赛入口，在 Tableau Public 公开发布英文工作簿，再向组委会提交作品链接。',
     team: '仅限以个人身份独立参赛。每人可提交一份作品。', effort: '资格赛需自行选题、整理可公开的数据并设计图表。晋级现场决赛后，三位选手使用同一数据集限时 20 分钟作图。',
-    delivery: '可公开访问的英文 Tableau 工作簿，附支撑结论的数据。', cost: '无需购买产品即可参赛。', mode: '资格赛线上提交；2026 届决赛在美国圣迭戈举行。',
-    status: '2026 届已结束', archived: true, statusNote: '这一届的资格赛在 2025 年秋季收件，2026 年决赛已结束。可从历届作品了解评审标准，新一届赛题以官网为准。',
-    checked: '2026-11-24', edition: '2026 届 · 全球资格赛',
+    delivery: '可公开访问且允许下载的英文 Tableau 原生工作簿，附支撑结论的数据；Data App 不符合资格。', cost: '无需购买产品即可参赛。', mode: '资格赛线上提交；晋级选手在 Tableau Conference 2027 现场决赛。',
+    status: '2027 届资格赛进行中', statusNote: '2027 届资格赛于太平洋时间 2026 年 12 月 1 日 12:00 开放，作品提交截至 2027 年 1 月 18 日 11:59（北京时间 1 月 19 日 03:59）。每人限提交一件作品。',
+    checked: '2026-11-24', edition: '2027 届 · 全球资格赛',
     try: {label: '拆解入围前十的《Late-night Snacks》', url: 'https://www.tableau.com/blog/top-10-qualifiers-iron-viz-2026', note: '在作品页找到 Late-night Snacks，打开图表，试着用一句话概括作者的问题，再指出哪张图给出了证据。'},
     sources: [
-      {label: 'Tableau · 官方入口与评分标准', url: 'https://www.tableau.com/community/iron-viz'},
-      {label: 'Tableau · 2026 届资格与个人参赛规则（PDF）', url: 'https://wp.sfdcdigital.com/tableau/en-us/wp-content/uploads/sites/47/documents/iron-viz/Tableau-Public-Iron-Viz-2026-Global-Qualifier-Contest-Official-Rules.pdf'},
-      {label: 'Tableau · 本届决赛与获奖作品', url: 'https://www.tableau.com/blog/iron-viz-2026-iron-viz-championship'}
+      {label: 'Tableau · 2027 届资格赛入口与评分标准', url: 'https://www.tableau.com/community/iron-viz'},
+      {label: 'Tableau · 2027 届资格与参赛规则（PDF）', url: 'https://wp.sfdcdigital.com/tableau/en-us/wp-content/uploads/sites/47/documents/iron-viz/2027/TableauIronViz2027GlobalQualifierContestOfficialRules-English.pdf'},
+      {label: 'Tableau · 2026 届决赛与获奖作品', url: 'https://www.tableau.com/blog/iron-viz-2026-iron-viz-championship'}
     ],
-    events: [{title: '2026 届资格赛停止收件', start: '2025-11-21T23:59:00-08:00', kind: 'deadline', timezone: 'America/Los_Angeles'}], goals: ['参加比赛', '做出作品']
+    events: [{title: '2027 届资格赛停止收件', start: '2027-01-18T11:59:00-08:00', kind: 'deadline', timezone: 'America/Los_Angeles'}], goals: ['参加比赛', '做出作品']
   },
   {
     id: 'dgs-interactive', title: '全国大学生广告艺术大赛 · 线上互动广告', parent: '大广赛 · Da 线上互动广告',
