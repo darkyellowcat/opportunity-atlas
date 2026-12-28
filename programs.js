@@ -25,23 +25,23 @@ window.ATLAS_PROGRAMS = [
   },
   {
     id: 'gsoc', title: 'Google Summer of Code', parent: 'Google · GSoC',
-    kind: '开源导师项目', region: '国际项目', edition: '2026 届',
+    kind: '开源导师项目', region: '国际项目', edition: '2027 届',
     topics: ['计算机网络', '编译器'], goals: ['加入开源', '做出作品'],
-    summary: '选一个社区、与导师讨论，再提交个人项目提案。2026 年的 P4 Language Consortium 提供了网络编程语言和编译器方向的入口。',
+    summary: '选一个社区、与导师讨论，再提交个人项目提案。2027 届导师组织申请于 1 月 18 日开放，入选组织名单于 2 月 18 日公布。',
     audience: '面向年满 18 岁的学生或开源新人；居住地、身份及既往参与等条件以官方资格说明为准。',
     entry: '阅读感兴趣组织的项目想法，先与社区沟通，再到 GSoC 网站提交提案。', team: '个人申请；入选后与社区导师协作。',
     effort: '根据项目规模和与导师商定的开发计划安排时间。', delivery: '按获选提案交付代码、项目总结和最终评估。', cost: '项目设贡献者津贴，发放条件见官方 FAQ。', mode: '线上参与。',
-    status: '本届申请已截止', enrollmentClosed: true, archived: true, statusNote: '2026 届报名与评估已经结束。往届组织适合提前了解项目，新一届时间须另行核实。',
+    status: '申请尚未开放', statusNote: '2027 届日程已公布：贡献者申请于 UTC 2027 年 3 月 15 日 18:00 开放，3 月 30 日 18:00 截止（北京时间 3 月 16 日 02:00 至 3 月 31 日 02:00）。入选组织名单于 2 月 18 日公布。',
     checked: '2026-11-23',
     try: {label: '试一个 P4 网络编程练习', url: 'https://github.com/p4lang/tutorials', note: '本站选用的社区入门材料。找到 Basic Forwarding，先读数据包在交换机中如何转发。'},
     sources: [
       {label: '2026 组织实例 · P4', url: 'https://summerofcode.withgoogle.com/programs/2026/organizations/the-p4-language-consortium'},
-      {label: '官方日程', url: 'https://developers.google.com/open-source/gsoc/timeline'},
+      {label: '官方 2027 届日程与时间线', url: 'https://developers.google.com/open-source/gsoc/timeline'},
       {label: '资格与 FAQ', url: 'https://developers.google.com/open-source/gsoc/faq'}
     ],
     events: [
-      {title: '贡献者申请开始', start: '2026-03-16T18:00:00Z', kind: 'opens', scope: '2026 届贡献者', timezone: 'UTC'},
-      {title: '贡献者申请截止', start: '2026-03-31T18:00:00Z', kind: 'deadline', scope: '2026 届贡献者', timezone: 'UTC'}
+      {title: '2027 届贡献者申请开始', start: '2027-03-15T18:00:00Z', kind: 'opens', scope: '2027 届贡献者', timezone: 'UTC'},
+      {title: '2027 届贡献者申请截止', start: '2027-03-30T18:00:00Z', kind: 'deadline', scope: '2027 届贡献者', timezone: 'UTC'}
     ]
   },
   {
