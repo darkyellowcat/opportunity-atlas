@@ -32,24 +32,24 @@ window.ATLAS_EXTRA = [
   },{
     id:"ic-soc",title:"集创赛 · RISC-V CPU 设计与 FPGA 验证",parent:"全国大学生集成电路创新创业大赛 · SoC 设计",
     kind:"竞赛",contestFormat:"可单人组队",region:"国内发起",topics:["芯片设计","嵌入式系统"],summary:"以处理器设计为课题，把指令集和硬件电路联系起来，并在 FPGA 上验证设计。",
-    audience:"面向集成电路、计算机科学与技术等相关专业在校生。七星微的本题页面列 A、B 两组，报名前核对组别规则。",entry:"在集创赛官网读企业命题，再查看组别和学校安排。申请举办校选的高校须按校选流程推荐。",team:"按第十届章程，每队 1–3 名学生、1–2 名指导老师，允许跨校组队。",effort:"初赛、分赛区决赛、全国总决赛分阶段进行。",delivery:"按企业命题提交处理器设计和 FPGA 验证材料。",cost:"费用与硬件支持以赛项通知为准。",mode:"硬件设计、验证及分阶段评审。",
-    status:"2026 届参考",statusNote:"本卡展示第十届七星微企业命题。组委会已于 2026 年 12 月 11 日发布第十一届正式通知：报名截至 2027 年 3 月 5 日，初赛作品提交截至 4 月 1 日，分赛区决赛在 5 月，全国总决赛在 7 月上旬；第十一届具体赛题以官网命题页为准。",checked:"2026-11-23",edition:"第十届 · 2026 年",
+    audience:"面向集成电路、计算机科学与技术等相关专业在校生。第十一届按成员身份分组：成员均为本科生及以下为 A 组，含研究生（硕士/博士）为 B 组，部分赛题仅允许一组参赛；「七星微」命题页面标注 A、B 两组均可报名。",entry:"在集创赛官网注册组队、阅读企业命题后报名，报名表须经学校或学院盖章；申请举办校内选拔赛的高校须在 2027 年 4 月 1 日前完成校选。",team:"每队 1–3 名学生、每队指导教师 1–2 人，允许跨校组队。每位同学最多参加两个团队、各限报一个题目。",effort:"按第十一届日程：初赛作品 2027 年 4 月 1 日截止，分赛区决赛在 5 月，全国总决赛在 7 月上旬。",delivery:"按企业命题提交处理器设计和 FPGA 验证材料。",cost:"报名阶段每队交 300 元押金（按章程完成赛程但未获分赛区奖，初赛结束后 30 个工作日内退回；中途弃赛不退）；晋级分赛区决赛每队交 300 元参赛费，押金转为参赛费。",mode:"硬件设计、验证及分阶段评审。",
+    status:"2027 届报名中",statusNote:"组委会已于 2026 年 12 月 11 日发布第十一届正式通知：报名时间为 2026 年 12 月至 2027 年 3 月 5 日（如有调整以官网正式通知为准），初赛作品提交截至 4 月 1 日，分赛区决赛在 5 月（具体时间地点待定），全国总决赛在 7 月上旬（具体时间地点待定）。具体赛题与组别以官网命题页为准。",checked:"2026-11-23",edition:"第十一届 · 2027 年",
     try:{label:"读 RISC-V 处理器企业命题",url:"https://univ.ciciec.com/col.jsp?id=301",note:"在 SoC 设计题目中找到「七星微」，先列出需要设计的模块和验证方式。"},
     sources:[{label:"SoC 设计企业命题",url:"https://univ.ciciec.com/col.jsp?id=301"},{label:"组委会 · 第十一届正式通知（2026-12-11）",url:"https://univ.ciciec.com/h-nd-1150.html"},{label:"组委会 · 第十一届章程与组队要求",url:"https://univ.ciciec.com/col.jsp?id=123"},{label:"第十届全部命题",url:"https://univ.ciciec.com/col.jsp?id=288"},{label:"组委会赛事通知",url:"https://univ.ciciec.com/col.jsp?id=265"}],
-    events:[],goals:["参加比赛","做出作品"]
+    events:[{title:"第十一届报名截止",start:"2027-03-05",kind:"deadline",scope:"全国报名",timezone:"Asia/Shanghai"},{title:"第十一届初赛作品提交截止",start:"2027-04-01",kind:"deadline",scope:"全国报名",timezone:"Asia/Shanghai"}],goals:["参加比赛","做出作品"]
   },
   {
     id: 'swift-student-challenge', title: 'Apple Swift Student Challenge', parent: 'Apple 开发者',
     aliases: ['Swift 学生挑战赛', 'App 开发', '移动应用', '交互设计', 'SwiftUI'],
     kind: '竞赛', contestFormat: '个人赛', region: '国际项目', topics: ['前端与移动开发', '人机交互'],
     summary: '找一个值得用 App 解决的小问题，把核心体验做成三分钟内能试完的原型。例如，让第一次使用的人在离线状态下也能完成一项任务。',
-    audience: '中国大陆申请人通常须年满 14 岁，符合在读或近期毕业等学籍条件，且非全职受雇开发者。符合条件的国内高校学生可以直接申请。',
+    audience: '中国大陆申请人通常须年满 14 岁，符合在读或过去 90 天内毕业等学籍条件，且非全职受雇开发者。获奖以三次为限，杰出获奖者只能入选一次。符合条件的国内高校学生可以直接申请。',
     entry: '在 Apple 开发者网站免费注册，用本人账户在线申请。准备在读证明、学校联系人和英文作品。有效的中文在读证明也可提交。',
-    team: '每人独立创作并提交一件作品。', effort: '在提交期前完成开发和测试，让评审能在三分钟内离线体验核心功能。',
-    delivery: '提交 Xcode App 或 Swift Playground 的 App Playground。将英文内容和本地资源打包为不超过 500 MB 的 ZIP。',
-    cost: '免费注册的 Apple 开发者账号即可参赛。需使用支持本届 Xcode 或 Swift Playground 的设备。',
+    team: '每人独立创作并提交一件作品，集体作品不予接受；每人只能提交一个 App。', effort: '在提交期前完成开发和测试，让评审能在三分钟内离线体验核心功能。可使用 AI 工具辅助，但须如实披露全部使用情况。',
+    delivery: '提交 Xcode App 或使用 Swift Playground 构建的 App Playground，2027 届可面向任何 Apple 平台（iOS、iPadOS、macOS、visionOS、Apple tvOS、watchOS）。须用 Xcode 27 或 Swift Playground 4.7 及以上版本构建。将英文内容和本地资源打包为不超过 500 MB 的 ZIP，不得依赖网络连接。',
+    cost: '免费注册的 Apple 开发者账号即可参赛。设备须能运行 Xcode 27 或 Swift Playground 4.7 及以上版本。',
     mode: '国内学生可在 Apple 开发者网站线上提交，由评审离线体验。', status: '提交通道尚未开放',
-    statusNote: '2027 届提交期为太平洋时间 2 月 8 日至 28 日。截止折合北京时间 3 月 1 日 15:59。',
+    statusNote: '2027 届提交期为太平洋时间 2 月 8 日至 28 日。截止折合北京时间 3 月 1 日 15:59。Apple 另在太平洋时间 2027 年 1 月 14 日、2 月 4 日举办两场免费线上讲座。',
     checked: '2026-11-24', edition: '2027 届',
     try: {label: '在 Xcode 做一个聊天界面', url: 'https://developer.apple.com/tutorials/develop-in-swift/hello-swiftui', note: '跟随 Apple 的 Hello, SwiftUI 教程搭出两段对话，再改变气泡的布局，让读者一眼区分发言者。'},
     sources: [
@@ -59,7 +59,9 @@ window.ATLAS_EXTRA = [
     ],
     events: [
       {title: 'Swift 学生挑战赛开放作品提交', start: '2027-02-08', kind: 'opens', overall: true, scope: '太平洋当地日期', timezone: 'America/Los_Angeles'},
-      {title: 'Swift 学生挑战赛作品提交截止', start: '2027-02-28T23:59:00-08:00', kind: 'deadline', timezone: 'America/Los_Angeles'}
+      {title: 'Swift 学生挑战赛作品提交截止', start: '2027-02-28T23:59:00-08:00', kind: 'deadline', timezone: 'America/Los_Angeles'},
+      {title: '线上讲座「为 Swift Student Challenge 做好准备」', start: '2027-01-14', kind: 'event', scope: '免费线上讲座', timezone: 'America/Los_Angeles'},
+      {title: '线上讲座「打造你的 App 故事」', start: '2027-02-04', kind: 'event', scope: '免费线上讲座', timezone: 'America/Los_Angeles'}
     ],
     goals: ['参加比赛', '做出作品']
   },
@@ -160,17 +162,18 @@ window.ATLAS_EXTRA = [
     summary: '把指定命题做成可在手机上体验的互动作品。可以做 H5 页面或小程序，让读者通过一次选择、点击或操作理解你的创意。',
     audience: '面向国内各类高校全日制在校学生，含本科生、研究生和在华留学生。可先向本校负责大广赛的老师确认校内选拔安排。',
     entry: '在官网选命题，完成作品后到提交平台注册上传，再把参赛编号及对应材料交学校。作品由学校和赛区逐级推荐至全国总评审。',
-    team: '可独立创作，也可由同校最多 3 名学生合作。第 18 届全国获奖名单中有单人署名的线上互动作品。', effort: '给交互流程设计、手机端实现和真机测试留出时间。全国平台收件与学校初评各有安排。',
+    team: '可独立创作，也可由同校学生合作；第 18 届规则为同校最多 3 名学生，第 19 届人数要求以当届参赛指南为准。第 18 届全国获奖名单中有单人署名的线上互动作品。', effort: '给交互流程设计、手机端实现和真机测试留出时间。全国平台收件与学校初评各有安排。',
     delivery: '提交线上作品链接及二维码，并将两者交给学校。第 18 届要求作品适配主流手机屏幕、最多 15 页，并保持一年可访问。',
     cost: '全国组委会不收参赛费用。', mode: '线上上传作品，按本校要求另行报送材料并参加分级评审。',
-    status: '2026 届已结束', archived: true, statusNote: '第 18 届已公布评审结果。本条保留该届互动作品要求，可供了解下一届比赛前练习。', checked: '2026-11-24', edition: '第 18 届 · 2026 年',
+    status: '2027 届通知已发布', statusNote: '组委会于 2026 年 12 月 22 日发布第 19 届（2027）举办通知，并自 2026 年 11 月 21 日启动。2027 年 1–6 月为命题征集推广、学生创作阶段，7–8 月进行学校初评、赛区评选、全国总评审及营销创客全国总决赛。第 19 届参赛指南和作品提交截止尚未在官网公布，以官网及本校通知为准。', checked: '2026-11-24', edition: '第 19 届 · 2027 年',
     try: {label: '看线上互动广告真题要求，画出三个界面', url: 'https://www.sun-ada.net/home/about_intrs2.html', note: '打开第四部分的「D.互动类」，画出进入作品、用户做选择、得到反馈三个界面，再用手机原型走一遍。'},
     sources: [
+      {label: '大广赛组委会 · 第 19 届（2027）举办通知（2026-12-22）', url: 'https://www.sun-ada.net/home/about_intrs3.html'},
       {label: '大广赛组委会 · 参赛指南与互动类作品要求', url: 'https://www.sun-ada.net/home/about_intrs2.html'},
       {label: '西北农林科技大学 · 当届个人与团队报名说明', url: 'https://zhxy.nwsuaf.edu.cn/bksjy/jxdt/43565ff5238e4e03881a4c94701f0ecc.htm'},
       {label: '大广赛组委会 · 当届获奖作品查询', url: 'https://www.sun-ada.net/home/search/index'}
     ],
-    events: [{title: '第 18 届作品线上提交截止', start: '2026-06-12T16:00:00+08:00', kind: 'deadline', timezone: 'Asia/Shanghai', scope: '全国提交平台，校内初评时间另定'}], goals: ['参加比赛', '做出作品']
+    events: [], goals: ['参加比赛', '做出作品']
   },
   {
     id: 'james-dyson-award',

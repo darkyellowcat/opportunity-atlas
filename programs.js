@@ -185,11 +185,12 @@ window.ATLAS_PROGRAMS = [
     entry: '先提交资格初审申请，通过后进入贡献阶段，记录实际贡献，再提交最终申请。',
     team: '个人申请，按社区项目参与导师指导。', effort: '三个月，须满足官方申请指南中的时间要求。', delivery: '参与社区代码贡献，与导师约定阶段目标；本项目偏向 C、Git 和 Shell。',
     cost: '带津贴的实习，资格和发放安排以官方说明为准。', mode: '远程。',
-    status: '本轮申请已截止', enrollmentClosed: true, statusNote: '2026 年 12 月批次的最终申请已截止。录取名单公布与实习开展属于已申请者的后续节点。',
+    status: '本轮申请已截止', enrollmentClosed: true, statusNote: '2026 年 12 月批次的最终申请已截止。录取名单公布与实习开展属于已申请者的后续节点。下一期（2027 年 5 月批次）按官网年度节奏预计 2 月初开放 initial application、2 月底截止，确切日期以官网公布为准。',
     checked: '2026-11-23',
     try: {label: '读懂 Git 的命令行约定', url: 'https://git-scm.com/docs/gitcli', note: '本站选用的入门练习。查找双连字符的用途，尝试用它区分一个 Git 命令中的路径和选项。'},
     sources: [
       {label: '本届项目及日程', url: 'https://www.outreachy.org/apply/project-selection/'},
+      {label: '申请流程与年度时间线', url: 'https://www.outreachy.org/apply/'},
       {label: '资格与申请指南', url: 'https://www.outreachy.org/docs/applicant/'}
     ],
     events: [
